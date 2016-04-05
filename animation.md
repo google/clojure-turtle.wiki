@@ -16,7 +16,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It just so happens that the internal angles of a five-pointed star are all 144 degrees, so a simple 5-stage loop generates the desired shape. The end-result should look something like this:
 
-(image will go here once I know how, for now heres a sharable [link](https://drive.google.com/file/d/0BxEsaFmDRvM1WlZHWHZLU0JiUDQ/view?usp=sharing)) 
+(image will go here once I know how, for now heres a [link](https://drive.google.com/file/d/0BxEsaFmDRvM1WlZHWHZLU0JiUDQ/view?usp=sharing)) 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now that we have or object we need to make it move. To do this we will need something like the following sudo-code:
 
@@ -36,4 +36,4 @@ The wait command we already worked out would be (wait 17), and (clean) is just (
 
 For n, use the number of frames you want the animation to last for. In my example I used 1000 frames, which is 1000 frames / (60 frames/second) = 16.666 seconds of animation. Run the command and it should look something like this:
 
-(video will go here too once I can work out how to upload it)
+(video will go here too once I can work out how to upload it. For now here's a [link](https://drive.google.com/file/d/0BxEsaFmDRvM1eFNmWVhjUnRycDA/view?usp=sharing))
