@@ -40,10 +40,12 @@ This is not actually a circle but it has many small sides so it is close enough 
 
 The wait command we already worked out would be (wait 17), and (clean) is just (clean), so we have basically everything. All we have to do is plug in our draw function that we defined earlier and we get:
 
+For n, use the number of frames you want the animation to last for. In my example I used 1000 frames, which is 1000 frames / (60 frames/second) = 16.666 seconds of animation. 
+
 ```clojure
-(repeat n (all (star) (wait 17) (forward 10) (left 10) (clean) )
+(repeat 1000 (all (star) (wait 17) (forward 10) (left 10) (clean) )
 ```
 
-For n, use the number of frames you want the animation to last for. In my example I used 1000 frames, which is 1000 frames / (60 frames/second) = 16.666 seconds of animation. Run the command and it should look something like this:
+Run the command and it should look something like this:
 
 (video will go here too once I can work out how to upload it. For now here's a [link](https://drive.google.com/file/d/0BxEsaFmDRvM1eFNmWVhjUnRycDA/view?usp=sharing))
