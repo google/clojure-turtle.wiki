@@ -34,7 +34,7 @@
 (forward 10) (left 10)
 ```
 
-This is not actually a circle but it has many small sides so it is close enough for our purposes. Each side is of length 10, which means that our star will be moving at a rate of 10px/frame * 60 frame/sec = 600 pixles per second. That is fairly fast, and if you want to make it move at a more reasonable speed something like 5px/frame or even just 1 might be more better. Since this is a circle, just changing the side-length will alter the dimensions of the circular path, but we won't worry about that now.
+This is not actually a circle but it has many small sides so it is close enough for our purposes. Each side is of length 10, which means that our star will be moving at a rate of 10px/frame * 60 frame/sec = 600 pixels per second. That is fairly fast, and if you want to make it move at a more reasonable speed something like 5px/frame or even just 1px/frame might be better. Since this is a circle, just changing the side-length will alter the dimensions of the circular path, but we won't worry about that now.
 
 The wait command we already worked out would be (wait 17), and (clean) is just (clean), so we have basically everything. All we have to do is plug in our draw function that we defined earlier and we get:
 
