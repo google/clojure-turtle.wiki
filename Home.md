@@ -10,7 +10,9 @@ The wiki pages are a work-in-progress, and if you are interested, we would appre
   * [Recursion](recursion)
   * [Animation](animation)
 
-Share a kind thought for the [Contributors](contributors).
+## Contributors
+
+Share a kind thought for the [contributors](contributors) who have brought you clojure-turtle.
 
 ## End matter
 
