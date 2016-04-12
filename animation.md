@@ -48,4 +48,4 @@ For n, use the number of frames you want the animation to last for. In my exampl
 
 Run the command and it should look something like this:
 
-(video will go here too once I can work out how to upload it. For now here's a [link](https://drive.google.com/file/d/0BxEsaFmDRvM1eFNmWVhjUnRycDA/view?usp=sharing))
+[![](https://pixabay.com/static/uploads/photo/2015/10/01/21/39/background-image-967820_960_720.jpg)](https://www.youtube.com/watch?v=HQRPSCNzCTg)
