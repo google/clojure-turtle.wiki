@@ -1,5 +1,3 @@
-# Animation
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Animation in clojure-turtle is primarily handled using the `wait` command, which can allow drawings to unfold in stages. Coupled with the `clean` command, one can define distinct frames, drawing an image, waiting, then cleaning and starting over.
 
 ##How to use Wait
