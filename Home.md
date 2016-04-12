@@ -9,3 +9,5 @@ The wiki pages are a work-in-progress, and if you are interested, we would appre
 * Created works gallery
   * [Recursion](recursion)
   * [Animation](animation)
+
+Share a kind thought for the [Contributors](contributors).
