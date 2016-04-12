@@ -11,3 +11,7 @@ The wiki pages are a work-in-progress, and if you are interested, we would appre
   * [Animation](animation)
 
 Share a kind thought for the [Contributors](contributors).
+
+## End matter
+
+Wiki pages are released under a [Creative Commons 4.0 Attribution license](http://creativecommons.org/licenses/by/4.0/)
